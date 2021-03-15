@@ -1,10 +1,10 @@
 # OAuth Services Custom Responses
 You can access custom information for oauth services via the get(Information) method on Profile or send custom HTTP-Requests to the specific resource server.
 
-- (GitHub)[#Github]
-- (Google)[#Google]
-- (Discord)[#Discord]
-- (InteraApps)[#InteraApps]
+- [GitHub](#Github)
+- [Google](#Google)
+- [Discord](#Discord)
+- [InteraApps](#InteraApps)
 
 ## Example for accessing information
 ```java
