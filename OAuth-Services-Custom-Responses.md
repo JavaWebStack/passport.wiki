@@ -84,7 +84,7 @@ oAuth2Module.setOAuth2Callback((service, exchange, callback) -> {
   "verified": true,
   "mfa_enabled": false,
   "id": "USERID",
-  "avatar": "AVATERHASH",
+  "avatar": "AVATARHASH",
   "public_flags": 0,
   "locale": "de",
   "email": "info@javawebstack.org",
